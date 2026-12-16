@@ -1,0 +1,62 @@
+{
+ "slug": "birdfries-taste-of-home-cafe",
+ "biz": "Birdfries Taste Of Home Cafe",
+ "detail_name": "Birdfries Taste of Home Cafe",
+ "matched_name": "Birdfries Taste of Home Cafe",
+ "matched_addr": "22 E Main St, Yanceyville, NC 27379",
+ "fid": "0x89ad3591a0ef8513:0x28c05989e7176bf7",
+ "source": "google-maps-listing",
+ "harvested": "2026-12-15T22:57:53-0800",
+ "count": 6,
+ "photos": [
+  {
+   "file": "photo-1.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjGpklE-a2Z5cu6SOObfGxtetxrtp1afo6xT1HeusU2ieSjw-LAuI3B8SwaY6SNWbMnVFhRHFj92iu5Jai_s2kB4m81rn6wrtploJPzq8suDsYoyVuyGb3XQOYnAvj67HD_GFGFLIrEqd-I=w900-h675-p-k-no",
+   "bytes": 131516,
+   "w": 900,
+   "h": 675,
+   "sha256": "ff52efc6a2ec65b9"
+  },
+  {
+   "file": "photo-2.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgIH-zijHNFefUEj6u10QR7j4eMWfbYxUd-2Nz_rAdGfN5LYo3H9C1BxPdcEk19QSfnm4HwanU_Mz_nrvJcVRudQ2LGfLZacd3fnTvHJaoqIe9DYYGmj_UQNiL1z2fNCNA6fNGWaQJawSo=w900-h675-p-k-no",
+   "bytes": 98011,
+   "w": 900,
+   "h": 675,
+   "sha256": "81e31324067fa6cc"
+  },
+  {
+   "file": "photo-3.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WheApuu0lu5an38RkR7uoQBIGdqRjp8A87DpBhv4B3D9JvdTL-kd7kgVXBljACbCYk4wmUGW1ChM_BK8aXlxiGRYmDU3agdnZ7zToLfaAHIPMdDvIVUQfyeDQSU_a9Wqe0qUqcWKpLc5yY=w900-h675-p-k-no",
+   "bytes": 194800,
+   "w": 900,
+   "h": 675,
+   "sha256": "c31d18914a7e4d13"
+  },
+  {
+   "file": "photo-4.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Whlarles33NLBQFw6f_PmG44iR4J454NOXum3a00tZVMM-lknbC6H5XLgy57VqqhIa1dX2C3uQu2ZjItCaMPZCSuKkovpSlbHZvxld4NfuB0on_yreITl3QikNJZwloHd0rS6Ocm5IUaLKs=w900-h675-p-k-no",
+   "bytes": 130342,
+   "w": 900,
+   "h": 675,
+   "sha256": "86bb019e71d370b9"
+  },
+  {
+   "file": "photo-5.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj8b4d5MYha5qzHDNEkqZk7uIFl6MP0D5xddOuAsqIQMAh-_IypV7jR51hTFgUSo52ASpkRcuy4KGYD4T7ctKp_ZoRTjAiTbpLaaD_3oKqrrp15hp1LkbuVPuIzL9xVdAmc0GZMKQOLT6Va=w900-h675-p-k-no",
+   "bytes": 143053,
+   "w": 900,
+   "h": 675,
+   "sha256": "f4224538a828b157"
+  },
+  {
+   "file": "photo-6.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiZLPtPbT5ZzUMbDgoqmYqJ_3mHuZmKnE6BZiTLrzazqxvE7kSVsyXdGVTt33d2vc7TnTFX_hqnPpsSl4t8JYaD4LQG1a6T_DIWYR4CQHvN3NGtdNELU-Fjf23VLQM0zxTW1YWf4uVOy6_t=w900-h675-p-k-no",
+   "bytes": 213787,
+   "w": 900,
+   "h": 675,
+   "sha256": "c2a88ad4978ceb8f"
+  }
+ ],
+ "photos_available_on_listing": 10
+}

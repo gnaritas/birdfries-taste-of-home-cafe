@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://birdfries-taste-of-home-cafe-demo.up.railway.app/sitemap.xml

@@ -1,0 +1,7 @@
+{
+  "name": "birdfries-taste-of-home-cafe",
+  "version": "1.0.0",
+  "description": "Birdfries Taste Of Home Cafe — American comfort food cafe, 22 E. Main Street, Yanceyville NC — static site + contact relay",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" }
+}
